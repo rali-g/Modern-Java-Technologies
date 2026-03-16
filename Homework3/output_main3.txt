@@ -1,0 +1,19 @@
+=== US News - Pagination Test ===
+
+--- Page 1 ---
+Total results available: 2
+Page 1 articles: 2
+
+[P1-1] Uganda election result: Yoweri Museveni beats Bobi Wine to win a seventh term - BBC
+       Source: BBC News
+
+[P1-2] They quit their day jobs to bet on current events. A look inside the prediction market mania - NPR
+       Source: NPR
+
+
+--- Page 2 ---
+Page 2 articles: 0
+
+
+--- Summary ---
+Total articles fetched: 2 out of 2
